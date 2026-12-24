@@ -367,5 +367,13 @@ p+.upnote{margin-left:0}
 .email-contact{display:inline-flex;align-items:center;gap:10px;max-width:100%;font-size:clamp(14px,2vw,18px);line-height:1.45;color:var(--second);margin-top:18px;text-underline-offset:4px}
 .email-contact span{overflow-wrap:anywhere;min-width:0}
 .email-contact:hover{color:var(--accent);text-decoration:underline}
-#contact .email-contact{display:flex;width:fit-content;margin-top:0;margin-bottom:22px}
+.contact-actions{display:flex;align-items:stretch;flex-wrap:wrap;gap:12px}
+.contact-actions .primary{max-width:100%;justify-content:center}
+.mail-button{gap:10px}
+.mail-button span{overflow-wrap:anywhere;min-width:0}
+@media(max-width:620px){
+ .contact-actions{flex-direction:column;max-width:340px}
+ .contact-actions .primary{width:100%;padding-inline:12px;gap:9px}
+}
+@media(max-width:360px){.contact-actions .primary{font-size:14px}}
 @media(max-width:420px){.email-contact{font-size:14px;gap:8px}.email-contact .ic{width:16px;height:16px}}
