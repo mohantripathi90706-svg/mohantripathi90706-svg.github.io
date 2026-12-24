@@ -363,4 +363,9 @@ p+.upnote{margin-left:0}
  .cropsaathi table{white-space:normal;font-size:14px}
  .cropsaathi td,.cropsaathi th{padding:10px 4px}
 }
-
+/* Email contact */
+.email-contact{display:inline-flex;align-items:center;gap:10px;max-width:100%;font-size:clamp(14px,2vw,18px);line-height:1.45;color:var(--second);margin-top:18px;text-underline-offset:4px}
+.email-contact span{overflow-wrap:anywhere;min-width:0}
+.email-contact:hover{color:var(--accent);text-decoration:underline}
+#contact .email-contact{display:flex;width:fit-content;margin-top:0;margin-bottom:22px}
+@media(max-width:420px){.email-contact{font-size:14px;gap:8px}.email-contact .ic{width:16px;height:16px}}
